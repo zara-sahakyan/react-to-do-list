@@ -1,0 +1,59 @@
+    .todo-container {
+        background: #fff;
+        padding: 20px;
+        border-radius: 8px;
+        width: 300px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    input[type="text"] {
+        width: 80%;
+        padding: 8px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+    }
+
+    .add-btn {
+        padding: 8px 12px;
+        border: none;
+        background: #007bff;
+        color: white;
+        border-radius: 4px;
+        cursor: pointer;
+        margin-left: 10px;
+    }
+
+    ul {
+        list-style: none;
+        padding: 0;
+        margin-top: 20px;
+    }
+
+    li {
+        display: flex;
+        justify-content: flex-start;
+        padding: 6px 0;
+        border-bottom: 1px solid #9ccdd9;
+        background: #f9f9f9;
+        padding: 10px 14px;
+        margin: 8px 0;
+        border-radius: 8px;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+        transition: background 0.2s ease;
+    }
+
+    li:hover {
+        background: #f0f0f0;
+    }
+
+    li span {
+        min-width: 290px;
+        text-align: left;
+        padding: 0 15px;
+        margin-right: 15px;
+    }
+
+    li.completed span {
+        text-decoration: line-through;
+        color: #aaa;
+    }

@@ -1,38 +1,68 @@
 .App {
   text-align: center;
+  width: 420px;
+  margin: 20px auto;
+  background: #34aa101f;
+  padding: 40px;
+  box-shadow: 0 1px 15px rgb(127 122 122 / 42%);
+  border-radius: 20px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+h2 {
+  color: #2297b3;
+  margin: 0 0 20px 0;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+  margin-right: 12px;
+  cursor: pointer;
+  position: relative;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+input[type="checkbox"]:checked {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  margin-right: 25px;
+}
+
+input[type="checkbox"]:checked::after {
+  content: "✔";
+  color: #2297b3;
+  position: absolute;
+  font-size: 20px;
+  left: 4px;
+  top: -4px;
+}
+
+span {
+  flex-grow: 1;
+  font-size: 16px;
+  color: #333;
+}
+
+span.completed {
+  text-decoration: line-through;
+  color: #888;
+}
+
+button {
+  background: #9ccdd9;
+  border: none;
+  color: #1e1d1d;
+  font-weight: bold;
+  border-radius: 6px;
+  padding: 4px 10px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  border: 1px solid #3531315c;
+  max-height: 35px;
+}
+
+.form {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+  justify-content: space-between;
 }
