@@ -38,7 +38,7 @@ function App() {
 				todo={todo}
 				onDelete={(todoToDelete) => {
 					setTodo(
-						todo.filter((t) => t.id !== todoToDelete.id) // ✅ now returns a filtered array
+						todo.filter((t) => t.id !== todoToDelete.id) 
 					);
 				}}
 				onChange={(newTodo) => {
